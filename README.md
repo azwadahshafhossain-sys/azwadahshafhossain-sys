@@ -1,3 +1,5 @@
+<img align="right" width="150" src="https://azwadahshafhossain-sys.github.io/photo.jpg" alt="Azwad Ahshaf Hossain">
+
 <h1>Hi, I'm Azwad Ahshaf Hossain</h1>
 
 <p><b>E-commerce developer and Meta ads specialist from Dhaka, Bangladesh.</b><br>
@@ -11,8 +13,10 @@ I build high-converting online stores, then set up the ads and server-side track
 
 ### What I do
 
-- **E-commerce development:** mobile-first stores built to convert and to scale, from product catalogue and checkout to cash on delivery and order tracking
-- **Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling, with $10K+ in ad spend managed
+- **Custom e-commerce websites:** built to your requirements, mobile-first and made to convert and scale, from product catalogue and checkout to cash on delivery and order tracking
+- **Multi-vendor marketplaces:** seller dashboards, commissions, payouts and one shared checkout
+- **ERP software:** inventory, purchases, sales, accounts and staff in one system
+- **Social media marketing and Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling, with $10K+ in ad spend managed
 - **Tracking and analytics:** Meta Pixel, Conversions API, Google Tag Manager (web and server-side) and GA4
 - **Remote web development:** professional websites, landing pages and web apps for clients anywhere
 
