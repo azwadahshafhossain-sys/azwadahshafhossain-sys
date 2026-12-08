@@ -3,7 +3,7 @@
 <h1>Hi, I'm Azwad Ahshaf Hossain</h1>
 
 <p><b>Web developer with experience in e-commerce and Meta ads.</b><br>
-I enjoy building websites around what a business actually needs, from online stores and multi-vendor marketplaces to custom-designed websites built to your requirements. Each one comes with automation that takes care of orders, stock and tracking, and I help businesses reach the right customers through ads.</p>
+Tell me what your business needs and I'll build the website for it: a custom online store I can also run your ads and set up tracking that shows exactly which ads bring in sales</p>
 
 <p>
   <a href="https://azwadahshafhossain-sys.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2350FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
