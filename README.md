@@ -13,12 +13,12 @@ Tell me what your business needs and I'll build the website for it: a custom onl
 
 ### What I do
 
-- **Custom e-commerce websites:** built to your requirements, mobile-first and made to convert and scale, from product catalogue and checkout to cash on delivery and order tracking
-- **Multi-vendor marketplaces:** seller dashboards, commissions, payouts and one shared checkout
+- **Custom e-commerce websites:** built to your requirements, mobile-first and made to convert and scale, from product catalogue and checkout to cash on delivery and order tracking with fully   automation
+- **Multi-vendor website:** seller dashboards, commissions, payouts and one shared checkout
 - **ERP software:** inventory, purchases, sales, accounts and staff in one system
-- **Social media marketing and Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling, with $10K+ in ad spend managed
-- **Tracking and analytics:** Meta Pixel, Conversions API, Google Tag Manager (web and server-side) and GA4
-- **Remote web development:** professional websites, landing pages and web apps for clients anywhere
+- **Social media marketing and Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling
+- **Tracking and analytics:**  **Tracking and analytics:** I can setup google analytics 4, Facebook pixel conversion api, ga4 ecommerce complete tracking 
+- **Web development:** Full Stack Web Application Development
 
 ### Work
 
