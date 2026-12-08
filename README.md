@@ -15,7 +15,7 @@ Tell me what your business needs and I'll build the website for it: a custom onl
 
 - **Custom e-commerce websites:** Built around your requirements and ready to scale, with a custom, modern design that reflects your brand and end-to-end automation that handles everything from product catalogue and checkout to payments and order tracking, so you can focus on growing your business.
 - **Multi-vendor website:** seller dashboards, commissions, payouts and one shared checkout
-- - **ERP software:** custom business software covering inventory, purchases, sales and POS, accounts, HR and payroll, CRM and live reports, all in one system with role-based access for your team.
+- **ERP software:** custom business software covering inventory, purchases, sales and POS, accounts, HR and payroll, CRM and live reports, all in one system with role-based access for your team.
 - **Social media marketing and Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling
 - **Tracking and analytics:**  **Tracking and analytics:** I can setup google analytics 4, Facebook pixel conversion api, ga4 ecommerce complete tracking 
 - **Web development:** Full Stack Web Application Development
