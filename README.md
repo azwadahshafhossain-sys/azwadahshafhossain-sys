@@ -24,7 +24,7 @@ I build high-converting online stores, then set up the ads and server-side track
 
 - **14 live brand stores** for fashion, leather, beauty and food brands in Bangladesh: [see the portfolio](https://azwadahshafhossain-sys.github.io/#work)
 - **NextGen:** founder of a multi-tenant e-commerce SaaS website builder that lets anyone launch an online store without code
-- **Performance marketing** for Arabian Cloth, Ahlam Leather, Azwad Leather, Mustura Fashion and more
+- **Performance marketing** for Arabian Cloth, Ahlam Leather, Mustura Fashion , Rivon
 
 ### Tech stack
 
