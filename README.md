@@ -13,7 +13,7 @@ Tell me what your business needs and I'll build the website for it: a custom onl
 
 ### What I do
 
-- **Custom e-commerce websites:** built to your requirements, mobile-first and made to convert and scale, from product catalogue and checkout to cash on delivery and order tracking with fully   automation
+- **Custom e-commerce websites:** Built around your requirements and ready to scale, with a custom, modern design that reflects your brand and end-to-end automation that handles everything from product catalogue and checkout to payments and order tracking, so you can focus on growing your business.
 - **Multi-vendor website:** seller dashboards, commissions, payouts and one shared checkout
 - **ERP software:** inventory, purchases, sales, accounts and staff in one system
 - **Social media marketing and Meta ads:** full-funnel Facebook and Instagram campaigns, audience testing, retargeting and scaling
