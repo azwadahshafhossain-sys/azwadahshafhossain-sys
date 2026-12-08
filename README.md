@@ -22,8 +22,7 @@ Tell me what your business needs and I'll build the website for it: a custom onl
 
 ### Work
 
-- **14 live brand stores** for fashion, leather, beauty and food brands in Bangladesh: [see the portfolio](https://azwadahshafhossain-sys.github.io/#work)
-- **NextGen:** founder of a multi-tenant e-commerce SaaS website builder that lets anyone launch an online store without code
+- **Ecommerce Project** for fashion, leather, beauty and food brands in Bangladesh: [see the portfolio](https://azwadahshafhossain-sys.github.io/#work)
 - **Performance marketing** for Arabian Cloth, Ahlam Leather, Mustura Fashion , Rivon
 
 ### Tech stack
