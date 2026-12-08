@@ -36,8 +36,8 @@ I build high-converting online stores, then set up the ads and server-side track
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
   <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
-  <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white">
+  
+  
 </p>
 <p>
   <img alt="Meta Ads" src="https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white">
